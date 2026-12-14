@@ -60,18 +60,19 @@ affiliations:
   - OMRON SINIC X Corporation
 meta:
 bibtex: |
-  @inproceedings{
+  @inproceedings{ishitoya2026clap,
+    title     = {CLAP: Direct VLM-to-VLA Adaptation via Language-Action Grounding},
+    author    = {Yuri Ishitoya and Jeremy Siburian and Masashi Hamaya and Haruto Suzuki and Kuniaki Saito and Toshihiko Fukushima and Cristian C. Beltran-Hernandez and Mai Nishimura},
+    booktitle = {10th Annual Conference on Robot Learning},
+    year      = {2026}
+  }
 
-  ishitoya2026clap,
-
-  title={CLAP: Direct VLM-to-VLA Adaptation via Language-Action Grounding},
-
-  author={Yuri Ishitoya and Jeremy Siburian and Masashi Hamaya and Haruto Suzuki and Kuniaki Saito and Toshihiko Fukushima and Cristian C. Beltran-Hernandez and Mai Nishimura},
-
-  booktitle={10th Annual Conference on Robot Learning},
-
-  year={2026}
-
+  @misc{ishitoya2026lost,
+    title        = {Lost in Translation? Democratizing VLAs through Language-Anchored VLM-to-VLA Adaptation},
+    author       = {Yuri Ishitoya and Haruto Suzuki and Jeremy Siburian and Masashi Hamaya and Kuniaki Saito and Toshihiko Fukushima and Cristian C. Beltran-Hernandez and Mai Nishimura},
+    howpublished = {CoRL 2026 Workshop on Efficient Foundation Models for Real-Time Embodied AI},
+    url          = {https://efficient-embodied-ai.github.io/},
+    year         = {2026}
   }
 header:
   bg_curve: sinic_curve_c.png
@@ -300,6 +301,14 @@ body:
       No human labels and no external VQA data are needed. On the real UR5e (120 demos, 20 trials per configuration), combining both anchors lifts the 0.8B policy from **25% → 85%** in-domain and from **10% → 50%** with unseen distractors, using a 4B teacher.<sup>*</sup>
 
       <span class="uk-text-meta"><sup>*</sup> The CALM real-robot experiments were conducted separately from the Real-Robot Deployment section above, under different evaluation conditions, so the numbers are not directly comparable.</span>
+
+      #### CLAP + CALM Workshop Paper
+      <a href="calm_corl2026_workshop.pdf" target="_blank" rel="noreferrer" class="uk-link-reset" title="Open the CLAP + CALM workshop paper (PDF) in a new window">
+        <figure class="uk-margin-medium">
+          <img src="calm_corl2026_workshop_pages.webp" alt="First four pages of the CLAP + CALM workshop paper" class="uk-responsive-width" style="box-shadow: 0 4px 16px rgba(0,0,0,0.12); border-radius: 4px;" />
+          <figcaption class="uk-text-meta uk-text-center uk-margin-small-top"><em>Lost in Translation? Democratizing VLAs through Language-Anchored VLM-to-VLA Adaptation</em> (CoRL 2026 Workshop).</figcaption>
+        </figure>
+      </a>
 
       #### Posters
       Click a poster to enlarge it.
